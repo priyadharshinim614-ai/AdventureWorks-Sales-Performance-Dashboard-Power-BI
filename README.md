@@ -98,7 +98,7 @@ Star schema built around the `Sales_2017` fact table.
 
 ## Author
 
-**Priyadharshini M Name]**
+**Priyadharshini M**
 Aspiring Data Analyst | Power BI | SQL | Python | Excel
 www.linkedin.com/in/priyadharshini-m-a68059377
 
