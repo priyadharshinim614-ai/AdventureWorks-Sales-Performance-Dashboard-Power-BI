@@ -62,8 +62,9 @@ Star schema built around the `Sales_2017` fact table.
 | Revenue Contribution | Share of total revenue |
 
 ## Key Insights
-
-- [Add 3 to 4 findings from your dashboard, e.g. best month, top product, profit margin trend]
+▪️Generated 9.19M in revenue and 3.89M in profit at a 42.34% margin.
+▪️Monthly revenue grew about 44%, from 1.27M in January to 1.83M in June.
+▪️Accessories such as Tires and Tubes and Gloves had the highest margins but very low revenue, which suggests room to grow.
 
 ## Tools and Skills
 
